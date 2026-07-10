@@ -2,14 +2,7 @@ package com.example.inventory.config;
 
 import io.swagger.v3.oas.models.OpenAPI;
 import io.swagger.v3.oas.models.info.Info;
-
-// PAIN POINT (Library API break: springdoc 1.x -> 2.x):
-// In springdoc-openapi 2.x this class moves to:
-//   org.springdoc.core.models.GroupedOpenApi
-// and the Maven coordinate changes to springdoc-openapi-starter-webmvc-ui (2.x).
-// The io.swagger.v3.oas.models.* types below are unchanged across versions.
-import org.springdoc.core.GroupedOpenApi;
-
+import org.springdoc.core.models.GroupedOpenApi;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
