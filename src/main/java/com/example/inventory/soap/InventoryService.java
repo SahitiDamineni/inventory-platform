@@ -6,9 +6,9 @@ package com.example.inventory.soap;
 // pom.xml. On CXF 3.x they are javax.jws.*; CXF 4.x supplies the same
 // annotations under jakarta.jws.* instead -- so this import changes as a
 // DIRECT CONSEQUENCE of the pom.xml dependency upgrade, not a standalone edit.
-import javax.jws.WebMethod;
-import javax.jws.WebParam;
-import javax.jws.WebService;
+import jakarta.jws.WebMethod;
+import jakarta.jws.WebParam;
+import jakarta.jws.WebService;
 
 @WebService
 public interface InventoryService {

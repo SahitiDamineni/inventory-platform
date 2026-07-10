@@ -1,8 +1,8 @@
 package com.example.inventory.dto;
 
 // PAIN POINT (Jakarta namespace): javax.validation.* -> jakarta.validation.*
-import javax.validation.constraints.NotBlank;
-import javax.validation.constraints.PositiveOrZero;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.PositiveOrZero;
 
 public class ProductDto {
 

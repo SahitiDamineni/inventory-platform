@@ -2,7 +2,7 @@ package com.example.inventory.soap;
 
 // JUnit 4 full-context integration test, hitting the actual published SOAP
 // endpoint over HTTP via a CXF client proxy. Migration to JUnit 5: drop
-// @RunWith(SpringRunner.class) (the @SpringBootTest meta-annotation brings
+//  (the @SpringBootTest meta-annotation brings
 // SpringExtension under JUnit 5).
 //
 // Note: org.apache.cxf.jaxws.JaxWsProxyFactoryBean is a CXF class, not a
@@ -10,16 +10,16 @@ package com.example.inventory.soap;
 // change on the CXF 3.x -> 4.x upgrade -- only InventoryService/InventoryServiceImpl
 // (javax.jws.*) and SoapConfig (javax.xml.ws.Endpoint) do.
 import org.apache.cxf.jaxws.JaxWsProxyFactoryBean;
-import org.junit.Test;
-import org.junit.runner.RunWith;
+import org.junit.jupiter.api.Test;
+
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.test.web.server.LocalServerPort;
-import org.springframework.test.context.junit4.SpringRunner;
 
-import static org.junit.Assert.assertEquals;
-import static org.junit.Assert.assertTrue;
 
-@RunWith(SpringRunner.class)
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
 public class InventoryServiceSoapTest {
 

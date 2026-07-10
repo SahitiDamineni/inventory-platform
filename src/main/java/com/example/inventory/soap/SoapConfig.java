@@ -11,7 +11,7 @@ import org.springframework.context.annotation.Configuration;
 // a deliberate "one import changes, the adjacent one doesn't" case, same shape
 // as the springdoc/swagger split in product-catalog: do not let the agent
 // "helpfully" touch org.apache.cxf.* imports, only the javax.xml.ws one.
-import javax.xml.ws.Endpoint;
+import jakarta.xml.ws.Endpoint;
 
 @Configuration
 public class SoapConfig {

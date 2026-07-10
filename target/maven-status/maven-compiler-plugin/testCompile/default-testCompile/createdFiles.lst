@@ -1,0 +1,7 @@
+com/example/inventory/controller/OrderControllerTest.class
+com/example/inventory/repository/ProductRepositoryTest.class
+com/example/inventory/soap/InventoryServiceSoapTest.class
+com/example/inventory/service/OrderServiceTest.class
+com/example/inventory/service/ProductServiceTest.class
+com/example/inventory/repository/OrderRepositoryTest.class
+com/example/inventory/controller/ProductControllerTest.class

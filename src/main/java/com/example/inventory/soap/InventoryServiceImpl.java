@@ -7,7 +7,7 @@ import org.springframework.stereotype.Component;
 
 // PAIN POINT: same javax.jws -> jakarta.jws namespace change as the interface,
 // driven by the CXF starter version in pom.xml.
-import javax.jws.WebService;
+import jakarta.jws.WebService;
 
 @Component
 @WebService(serviceName = "InventoryService", endpointInterface = "com.example.inventory.soap.InventoryService")

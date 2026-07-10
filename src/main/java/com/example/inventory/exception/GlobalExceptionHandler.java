@@ -1,7 +1,7 @@
 package com.example.inventory.exception;
 
 // PAIN POINT (Jakarta namespace): javax.servlet.* -> jakarta.servlet.*
-import javax.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletRequest;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

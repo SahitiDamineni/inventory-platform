@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.inventory.soap.InventoryServiceSoapTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.094 s -- in com.example.inventory.soap.InventoryServiceSoapTest

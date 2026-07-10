@@ -1,7 +1,7 @@
 package com.example.inventory.model;
 
 // PAIN POINT (Jakarta namespace): javax.persistence.* -> jakarta.persistence.*
-import javax.persistence.*;
+import jakarta.persistence.*;
 
 @Entity
 @Table(name = "products")
